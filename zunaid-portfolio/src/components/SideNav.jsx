@@ -1,14 +1,12 @@
 import './SideNav.css'
 import { useState, useEffect } from 'react'
-import { FiGrid, FiUser, FiCode, FiMonitor, FiEdit, FiBookOpen, FiMail } from 'react-icons/fi'
+import { FiGrid, FiUser, FiCode, FiBookOpen, FiMail } from 'react-icons/fi'
 
 const links = [
   { id: 'home', title: 'Home', icon: <FiGrid /> },
   { id: 'about', title: 'About', icon: <FiUser /> },
   { id: 'skills', title: 'Skills', icon: <FiCode /> },
-  { id: 'projects', title: 'Works', icon: <FiMonitor /> },
-  { id: 'research', title: 'Research', icon: <FiEdit /> },
-  { id: 'blogs', title: 'Blogs', icon: <FiBookOpen /> },
+  { id: 'blogs', title: 'My Projects & Works', icon: <FiBookOpen /> },
   { id: 'contact', title: 'Contact', icon: <FiMail /> },
 ]
 

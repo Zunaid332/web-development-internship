@@ -12,7 +12,7 @@ function Blogs() {
     <section className="blogs" id="blogs">
       <div className="container">
         <SectionHeader
-          title="Blogs"
+          title="My Projects & Works"
           subtitle="My projects, research papers and thesis proposal. Open any one to read about it or view the files."
         />
 

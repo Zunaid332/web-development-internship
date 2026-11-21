@@ -6,7 +6,7 @@ import { blogs } from '../blogs'
 
 const links = [
   { href: '#home', label: 'Home' },
-  { href: '#blogs', label: 'Blogs' },
+  { href: '#blogs', label: 'My Projects & Works' },
 ]
 
 // Below this width the search bar collapses to an icon

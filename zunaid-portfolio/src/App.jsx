@@ -4,8 +4,6 @@ import SideNav from './components/SideNav'
 import Hero from './components/Hero'
 import About from './components/About'
 import Skills from './components/Skills'
-import Projects from './components/Projects'
-import Research from './components/Research'
 import Blogs from './components/Blogs'
 import BlogPost from './components/BlogPost'
 import Contact from './components/Contact'
@@ -56,8 +54,6 @@ function App() {
             <Hero />
             <About />
             <Skills />
-            <Projects />
-            <Research />
             <Blogs />
             <Contact />
           </main>

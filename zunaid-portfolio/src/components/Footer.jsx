@@ -13,7 +13,7 @@ function Footer() {
         </p>
 
         <div className="footer-links">
-          <a href="#blogs">Blogs</a>
+          <a href="#blogs">My Projects &amp; Works</a>
           <a href="#home" className="to-top">
             Back to top <FiArrowUp />
           </a>
